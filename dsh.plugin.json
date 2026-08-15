@@ -1,0 +1,12 @@
+{
+  "name": "dsh-plugin-safety",
+  "description": "DSH 插件健康告警：预检失败自动禁用后页面持久弹窗；出现不可用插件告警即自动创建 headless 修复会话",
+  "version": "0.1.0",
+  "entry": {
+    "name": "dsh-plugin-safety",
+    "inject": []
+  },
+  "client": {
+    "platform": "web"
+  }
+}
