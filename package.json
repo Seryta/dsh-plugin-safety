@@ -1,7 +1,7 @@
 {
   "name": "dsh-plugin-safety",
   "description": "DSH 插件健康告警：预检失败自动禁用后页面持久弹窗；出现不可用插件告警即自动创建 headless 修复会话，叉掉前刷新/重开页面告警都在",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "license": "MIT",
   "type": "module",
   "main": "index.js",
@@ -14,6 +14,7 @@
     "index.js",
     "client.js",
     "scripts/check-profile-plugins.py",
+    "scripts/run-fix-session.sh",
     "test",
     "cordis.patch.yml",
     "dsh.plugin.json",

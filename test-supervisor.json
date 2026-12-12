@@ -1,0 +1,1 @@
+{"schemaVersion":1,"id":"compat.safety.supervisor","kind":"test","image":"node:24-slim","command":["node","--test","test/supervisor.test.mjs"],"workdir":"/work","inputs":["test","scripts"],"mounts":[{"source":"${WORKSPACE}","target":"/work","readOnly":true}],"network":"none","resources":{"milliCPU":500,"memoryMiB":512}}

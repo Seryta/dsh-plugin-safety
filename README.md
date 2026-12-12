@@ -76,6 +76,8 @@ dsh plugin --profile web add github:Seryta/dsh-plugin-safety
 安装后重启 dsh-web（host 半部需要进程重新 import；client.js 是静态服务，
 重启前刷新页面也能拿到新逻辑）。
 
+已使用独立重试监督器的部署可将 `scripts/run-fix-session.sh` 安装到 `$DSH_HOME/plugin-maintenance/`，由部署的预检程序调用。监督器优先使用服务指定的 `DSH_BIN` 和 `DSH_HOME`，仅在还有下一次尝试时退避。未配置 `DSH_BIN` 的监督器和原版 Python 脚本的直接启动路径使用 PATH 中的 `dsh`。
+
 如果同时想要启动前预检（推荐），把随包脚本放到 `$DSH_HOME/scripts` 并
 挂到 systemd `ExecStartPre`：
 
